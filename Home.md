@@ -2,3 +2,4 @@ This library supported by HappyFresh team. Hopefully it will be ease your androi
 
 ## Helper
 * [StringHelper](https://github.com/happyfresh/HappySupportAndroid/wiki/StringHelper)
+### [HappyTracker](https://github.com/happyfresh/HappySupportAndroid/wiki/HappyTracker)
