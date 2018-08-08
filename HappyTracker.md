@@ -25,8 +25,21 @@ Like retrofit, we create an Interface who provide TrackerAdapter
 ```java
 @Provider(TrackerAdapter.class)
 public interface TrackerEvent {
-    @Event("View Home Screen")
-    void viewHomeScreen(@Property("source") String source);
+  
+  // it will be call onIdentify at Adapter
+  @Identify
+  void identify(@Property("user_id") String userId);
+
+  // it will be call onSaveProperties at Adapter
+  // Save properties for event "View Home Screen"
+  @SaveProperties("View Home Screen")
+  void savePropertiesViewHomeScreen(@Property("source") String source);
+  
+  // Track "View Home Screen"
+  // optional true -> if source is null then doesn't included into properties in onEvent
+  // overwrite true -> if property source already in saveProperties than will be using saveProperties
+  @Event("View Home Screen")
+  void viewHomeScreen(@Property(value = "source", optional = true, overwrite = false) String source);
 }
 ```
 Finally, we can use Tracker `Tracker.create(context, TrackerEvent.class).viewHomeScreen(source)`
