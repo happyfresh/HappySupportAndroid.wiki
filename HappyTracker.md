@@ -58,3 +58,10 @@ Finally, we can use Tracker `Tracker.create(context, TrackerEvent.class).viewHom
   * value: key or value event who want save properties
 
 ***
+
+### How to get
+```gradle
+dependencies {
+    implementation 'com.github.happyfresh.HappySupportAndroid:happytracker:$latest_version'
+}
+```
