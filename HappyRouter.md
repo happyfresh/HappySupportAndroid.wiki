@@ -44,7 +44,7 @@ The idea is HappyRouter will create class `MainActivityRouter` and `MainActivity
 ### How to get
 ```gradle
 dependencies {
-    implementation 'com.github.happyfresh.HappySupportAndroid:happyrouter:$latest_version'
-    annotationProcessor 'com.github.happyfresh.HappySupportAndroid:happyrouter-processor:$latest_version'
+    implementation "com.github.happyfresh.HappySupportAndroid:happyrouter:$latest_version"
+    annotationProcessor "com.github.happyfresh.HappySupportAndroid:happyrouter-processor:$latest_version"
 }
 ```
