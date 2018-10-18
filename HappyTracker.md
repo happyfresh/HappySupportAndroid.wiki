@@ -62,6 +62,6 @@ Finally, we can use Tracker `Tracker.create(context, TrackerEvent.class).viewHom
 ### How to get
 ```gradle
 dependencies {
-    implementation 'com.github.happyfresh.HappySupportAndroid:happytracker:$latest_version'
+    implementation "com.github.happyfresh.HappySupportAndroid:happytracker:$latest_version"
 }
 ```
