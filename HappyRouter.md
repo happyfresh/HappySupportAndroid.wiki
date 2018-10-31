@@ -48,3 +48,17 @@ dependencies {
     annotationProcessor "com.github.happyfresh.HappySupportAndroid:happyrouter-processor:$latest_version"
 }
 ```
+
+***
+
+## We support [Parceler](https://github.com/johncarl81/parceler)
+For you using [Parceler](https://github.com/johncarl81/parceler), you can create TypeConverter like below
+```java
+public class PeopleTypeConverter extends TypeConverter<People, Parcelable>() {
+
+    public People getOriginalValue(Parcelable extraValue) {
+        return Parcels.unwrap<People>(extraValue)
+    }
+}
+```
+After that, each application create you should add TypeConverter into Router like this `Router.addTypeConverter(PeopleTypeConverter.class)`
